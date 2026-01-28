@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">        
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario de Ingreso</title>
+    </head>
+    <body>
+        <img src="https://t4.ftcdn.net/jpg/02/82/00/75/360_F_282007508_wdCUP7hUMNK1Cuzj7XmOcFmzyzJ0Nnp9.jpg" width="100%" height="350px" alt="FormularioImg">
+        <hr>
+
+        <form action="/submit" method="post">
+            <h1><img src="https://static.vecteezy.com/system/resources/thumbnails/013/923/528/small/sports-car-silhouette-black-logo-png.png" width="100px" >Formulario de Registro</h1>
+            <label for="name">Nombre:</label>
+            <input type="text" id="name" name="name" required><br><br>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required><br><br>
+
+            <label for="marca">Marca:</label>
+            <select name="marca"id="">
+                <option value="">Selecciona una opcion</option>
+                <option value="bmw">BMW</option>
+                <option value="sw">Swift</option>
+                <option value="ch">Chevrolet</option>
+                <option value="fr">Ford</option>
+            </select>
+            <br><br>
+
+            <label for="Modelo">Modelo:</label>
+            <input type="text" id="Modelo" name="Modelo" required><br><br>
+
+            <hr>
+
+            <h1>Tipo de servicio:<img src="https://images.vexels.com/media/users/3/157675/isolated/preview/4e60fa416a33f12786f83f4a29c095e5-icono-de-llave-inglesa-y-engranaje.png" width="30px" height="30px"></h1>
+            <label for="tipoServicio">Selecciona el tipo de servicio:</label><br>
+            <input type="radio" id="servicio1" name="tipoServicio" value="servicio1">
+            <label for="servicio1">Aceite</label><br>
+            <input type="radio" id="servicio2" name="tipoServicio" value="servicio2">
+            <label for="servicio2">Balanceo </label><br>
+            <input type="radio" id="servicio3" name="tipoServicio" value="servicio3">
+            <label for="servicio3">Afinación</label><br>
+            <hr>
+            <h3>Servicio</h3>
+            <select name="servicio" id="servicio">
+                <option value="tiposervicio">Selecciona el tipo de servicio</option>
+                <option value="priv">Privado</option>
+                <option value="pub">Público</option>
+            </select>
+        </form>
+    </body>
+</html>
